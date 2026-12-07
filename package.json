@@ -1,0 +1,33 @@
+{
+  "name": "evenbetteragent",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Even Realities G2 LLM Markdown agent powered by EvenMark with contextual hands-free quick replies",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elijahsgh/EvenBetterAgent.git"
+  },
+  "homepage": "https://github.com/elijahsgh/EvenBetterAgent#readme",
+  "bugs": {
+    "url": "https://github.com/elijahsgh/EvenBetterAgent/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/start-sim.mjs",
+    "dev": "vite --host 0.0.0.0 --port 5175 --strictPort",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 5175",
+    "pack": "npm run build && node scripts/pack-ehpk.mjs"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16",
+    "evenmark": "file:../evenmark"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-cli": "^0.3.1",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  }
+}
